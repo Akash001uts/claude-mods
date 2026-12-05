@@ -5,20 +5,47 @@ for assignments and side projects, and two things kept annoying me: I never knew
 until it auto-compacted, and when it did compact I'd lose track of where I was. So I built these to fix that for
 myself. They're small, but they've made my sessions a lot less messy, so I figured I'd share them.
 
-| Mod | What it does | Status |
-| --- | --- | --- |
-| [context-bar](plugins/context-bar) | Always-on bar showing how full the context window is, plus your rate limits | Published in Claude's plugin directory |
-| [auto-handoff](plugins/auto-handoff) | Hands a long session off cleanly before it compacts (was context-handoff) | In review for the directory |
-| [pinned-notes](plugins/pinned-notes) | Pins notes to a session so they stay on screen and Claude keeps to them (was session-pins) | In review for the directory |
-| [voice-profile](plugins/voice-profile) | Learns how you write once, then drafts messages that sound like you | New, not submitted yet |
-| [assessment-marker](plugins/assessment-marker) | Marks your uni assessments against the real rubric, with HD as the bar | New, not submitted yet |
-| [session-archive](plugins/session-archive) | Keeps a copy of every session before the 30-day cleanup, with titles, search and a stats pane | New, not submitted yet |
-| [course-correct](plugins/course-correct) | Notes for Claude when it loops on the same error, says "done" without checking, or slips into habits you've banned | New, not submitted yet |
-| [tool-guards](plugins/tool-guards) | No shell file edits (so /rewind works), no attribution in your commits, asks before huge reads | New, not submitted yet |
-| [needs-you](plugins/needs-you) | Slack DM when Claude has been waiting on you; reply there to carry on | New, not submitted yet |
-| [application-assistant](plugins/application-assistant) | Job and internship applications: role scan, eligibility checks, packs, form filling, tracker, reminders | New, not submitted yet |
+| Mod | What it does | Lite version (start here) | Full version (with code) |
+| --- | --- | --- | --- |
+| context-bar | Always-on bar showing how full the context window is, plus your rate limits | Full version only | [context-bar](plugins/context-bar): published in Claude's plugin directory |
+| auto-handoff | Hands a long session off cleanly before it compacts (was context-handoff) | [auto-handoff-lite](lite/auto-handoff) | [auto-handoff](plugins/auto-handoff): in review for the directory |
+| pinned-notes | Pins notes to a session so they stay on screen and Claude keeps to them (was session-pins) | [pinned-notes-lite](lite/pinned-notes) | [pinned-notes](plugins/pinned-notes): in review for the directory |
+| voice-profile | Learns how you write once, then drafts messages that sound like you | [voice-profile-lite](lite/voice-profile) | [voice-profile](plugins/voice-profile): new, not submitted yet |
+| assessment-marker | Marks your uni assessments against the real rubric, with HD as the bar | [assessment-marker-lite](lite/assessment-marker) | [assessment-marker](plugins/assessment-marker): new, not submitted yet |
+| session-archive | Keeps a copy of every session before the 30-day cleanup, with titles, search and a stats pane | [session-archive-lite](lite/session-archive) | [session-archive](plugins/session-archive): new, not submitted yet |
+| course-correct | Notes for Claude when it loops on the same error, says "done" without checking, or slips into habits you've banned | [course-correct-lite](lite/course-correct) | [course-correct](plugins/course-correct): new, not submitted yet |
+| tool-guards | No shell file edits (so /rewind works), no attribution in your commits, asks before huge reads | [tool-guards-lite](lite/tool-guards) | [tool-guards](plugins/tool-guards): new, not submitted yet |
+| needs-you | Slack DM when Claude has been waiting on you; reply there to carry on | [needs-you-lite](lite/needs-you) | [needs-you](plugins/needs-you): new, not submitted yet |
+| application-assistant | Job and internship applications: role scan, eligibility checks, packs, form filling, tracker, reminders | [application-assistant-lite](lite/application-assistant) | [application-assistant](plugins/application-assistant): new, not submitted yet |
 
-## Install
+## Install: lite versions (start here)
+
+In November 2026 the plugin directory started accepting mods (plugins with code) only from Verified organisations, and
+there's no way to apply to be one yet. So I made code-free versions of nine of them, built only from skills,
+Markdown and JSON. They do less (nothing draws on screen, and most of them only act when you ask), but they can go in
+the directory. Each one's README has a "What's different from the code version" section.
+
+```
+/plugin marketplace add Akash001uts/claude-mods
+/plugin install assessment-marker-lite@akash-mods
+/plugin install application-assistant-lite@akash-mods
+/plugin install voice-profile-lite@akash-mods
+/plugin install auto-handoff-lite@akash-mods
+/plugin install pinned-notes-lite@akash-mods
+/plugin install session-archive-lite@akash-mods
+/plugin install course-correct-lite@akash-mods
+/plugin install tool-guards-lite@akash-mods
+/plugin install needs-you-lite@akash-mods
+```
+
+Install the code version or the lite one of each, not both: they share commands and do the same job.
+None of them ship hooks (the directory only takes those from Verified organisations, prompt hooks included).
+needs-you-lite's setup adds one hook to your own settings that calls
+your claude.ai Slack connector, after showing you the change and asking.
+
+## Full versions (with code)
+
+context-bar only comes in this version.
 
 ```
 /plugin marketplace add Akash001uts/claude-mods
@@ -38,30 +65,6 @@ You can install just the ones you want. You need a recent Claude Code build that
 (function-hook plugins). I built these on 2.1.288.
 
 To get new versions, run `/plugin marketplace update akash-mods`.
-
-## Lite versions (no code)
-
-In November 2026 the plugin directory started accepting mods (plugins with code) only from Verified organisations, and
-there's no way to apply to be one yet. So I made code-free versions of nine of them, built only from skills,
-Markdown and JSON. They do less (nothing draws on screen, and most of them only act when you ask), but they can go in
-the directory. Each one's README has a "What's different from the code version" section.
-
-```
-/plugin install assessment-marker-lite@akash-mods
-/plugin install application-assistant-lite@akash-mods
-/plugin install voice-profile-lite@akash-mods
-/plugin install auto-handoff-lite@akash-mods
-/plugin install pinned-notes-lite@akash-mods
-/plugin install session-archive-lite@akash-mods
-/plugin install course-correct-lite@akash-mods
-/plugin install tool-guards-lite@akash-mods
-/plugin install needs-you-lite@akash-mods
-```
-
-Install the code version or the lite one of each, not both: they share commands and do the same job.
-None of them ship hooks (the directory only takes those from Verified organisations, prompt hooks included).
-needs-you-lite's setup adds one hook to your own settings that calls
-your claude.ai Slack connector, after showing you the change and asking.
 
 ## context-bar
 
