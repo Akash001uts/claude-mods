@@ -7,7 +7,8 @@ permissions:
 
 jobs:
   validate-and-test:
-    runs-on: ubuntu-latest
+    # The existing test fixtures use Windows session roots and user profiles.
+    runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -18,11 +19,14 @@ jobs:
       - name: Validate the marketplace and plugin manifests
         run: |
           claude plugin validate .claude-plugin/marketplace.json
-          for plugin in plugins/*/ lite/*/; do
-            claude plugin validate "$plugin"
-          done
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          foreach ($plugin in Get-ChildItem plugins, lite -Directory) {
+            claude plugin validate $plugin.FullName
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          }
       - name: Run plugin tests
         run: |
-          for plugin in plugins/*/; do
-            claude plugin test "$plugin"
-          done
+          foreach ($plugin in Get-ChildItem plugins -Directory) {
+            claude plugin test $plugin.FullName
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          }
