@@ -1,9 +1,15 @@
 # akash-mods
 
-A couple of mods I made for [Claude Code](https://claude.com/claude-code). I'm a uni student and I use Claude Code a lot
-for assignments and side projects, and two things kept annoying me: I never knew how full the context window was
-until it auto-compacted, and when it did compact I'd lose track of where I was. So I built these to fix that for
-myself. They're small, but they've made my sessions a lot less messy, so I figured I'd share them.
+Ten tools I built for Claude Code. Start with [Context Bar](plugins/context-bar) to see how much context is left, or [Auto Handoff](lite/auto-handoff) to carry a long task into a fresh session.
+
+![context-bar above the prompt: a coloured bar at 9% of a 1M window, the token count for each category, and a line with rate limits, room left before compact and session length](docs/context-bar.png)
+
+Install Context Bar in Claude Code:
+
+```
+/plugin marketplace add Akash001uts/claude-mods
+/plugin install context-bar@akash-mods
+```
 
 | Mod | What it does | Lite version (start here) | Full version (with code) |
 | --- | --- | --- | --- |
@@ -70,8 +76,6 @@ To get new versions, run `/plugin marketplace update akash-mods`.
 
 A bar above (or below) the prompt that shows how full your context window is, split into the same categories `/context` uses
 (system prompt, tools, memory files, messages and so on).
-
-![context-bar above the prompt: a coloured bar at 9% of a 1M window, the token count for each category, and a line with rate limits, room left before compact and session length](docs/context-bar.png)
 
 **Why it's useful:** I used to run `/context` every so often just to check. Now it's always there, so I can see when a
 session is getting heavy and decide to wrap up before things get compacted. The third line shows your 5-hour and 7-day
