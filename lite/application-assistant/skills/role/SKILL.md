@@ -50,7 +50,7 @@ Folder: `<applications folder>/Applications/NN_Company_Role/` (NN the next numbe
 - `Application_Brief.md`: date checked, link, status; the facts (grad window, dates, duties, pay); the files; form
   answers (grad date, how they heard, work rights and sponsorship, availability, salary, notice period) taken from the
   profile so they're the same across firms; risks and open questions.
-- PDFs, if the form wants them: render with Word or LibreOffice if installed.
+- If the form asks for PDFs, use Word or LibreOffice to export them when either is already on the computer.
 
 Check every file against the never-claim list and say it passed.
 

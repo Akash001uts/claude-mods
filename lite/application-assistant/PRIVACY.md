@@ -28,7 +28,7 @@ normal tools.
 ## Who it's shared with
 
 - Anthropic, through Claude Code: what Claude reads to check roles and write packs, the same as any other file you
-  open with Claude, under your Claude account's terms and Anthropic's privacy policy.
+  open with Claude, under the same account terms and privacy rules Anthropic applies to your other Claude sessions.
 - Anthropic's cloud, if you say yes to the daily scan: the scheduled routine's prompt holds the parts of your profile
   the scan needs (role types, places, target companies, dates), because the routine can't read your files.
 - Job boards and search: the scan sends searches (company names, role types and places), never your name or resume.

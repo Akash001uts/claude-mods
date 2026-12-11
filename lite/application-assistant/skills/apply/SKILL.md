@@ -36,15 +36,13 @@ remaining words as its arguments, then follow what it says. Don't do the work fr
 
 Help block (show it exactly):
 
-```
-/apply                 rundown: scan status, new roles, what's due, follow-ups
-/apply check           scan for roles, sweep your inbox, update the tracker
-/apply <posting>          check a role and build its application pack
-/apply ready <role>    the 7-point pre-submit check
-/apply fill <role>     fill the form in Chrome (you review and submit)
-/apply review          weekly review now
-/apply setup           set up or edit your profile
-```
+- `/apply` rundown: scan status, new roles, what's due, follow-ups
+- `/apply check` scan for roles, sweep your inbox, update the tracker
+- `/apply <posting>` check a role and build its application pack
+- `/apply ready <role>` the 7-point pre-submit check
+- `/apply fill <role>` fill the form in Chrome (you review and submit)
+- `/apply review` weekly review now
+- `/apply setup` set up or edit your profile
 
 ## The rundown
 

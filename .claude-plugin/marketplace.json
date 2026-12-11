@@ -113,7 +113,7 @@
       "name": "application-assistant-lite",
       "source": "./lite/application-assistant",
       "description": "Job and internship applications, code-free: /apply rundown with what's due, role scans, eligibility checks against your own profile, application packs, form filling in Chrome for you to submit, and a tracker kept up to date from your inbox (Code-free version of application-assistant: install one or the other, not both.)",
-      "version": "1.0.5"
+      "version": "1.0.6"
     }
   ]
 }
