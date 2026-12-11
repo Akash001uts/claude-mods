@@ -6,7 +6,7 @@ argument-hint: "<role folder or company>"
 
 # Fill the form
 
-Read the pack's `Application_Brief.md` and the profile (`~/.claude/application-assistant/profile.md`). Load the
+Read the pack's `Application_Brief.md` and the profile (`~/application-assistant/profile.md`). Load the
 Claude in Chrome tools and open the posting's application form in a new tab.
 
 - Fill fields from the brief's form answers and the profile, so availability, work rights and grad date read the

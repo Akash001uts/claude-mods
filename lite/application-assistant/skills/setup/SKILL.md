@@ -10,11 +10,14 @@ Build (or edit) the profile every other application-assistant skill works from, 
 at a time with the AskUserQuestion tool where there are clear options and in plain chat where answers are free text.
 Nothing personal is assumed: every field comes from the user's own answers or their own resumes.
 
-Files, all in `~/.claude/application-assistant/`:
+Files, all in `~/application-assistant/`:
 
 - `profile.md`: the profile, in the sections below. The user's to read and edit.
-- `state.json`: what `/apply` reads for the rundown (shape below). Write valid JSON only. If an older
-  file from the code version holds the same fields, copy them across.
+- `state.json`: what `/apply` reads for the rundown (shape below). Write valid JSON only.
+
+If the user used the code version of application-assistant, its data folder (in Claude's own folder in their
+home directory) has the same files. On a first setup, offer to copy `profile.md`, `reminders.json` and `digests/`
+across, and its folder, scan time and review day into `state.json`.
 - `reminders.json`: `[]` to start; other skills add to it.
 - `digests/`: the scan's daily digests and `seen.json`.
 
@@ -58,8 +61,8 @@ Ask in this order. Say why each one matters in a few words, and that they can sk
     it then, or they can run `/apply check` any time.
 12. **Weekly review**: on or off, and which day.
 13. **Rundown at the start of a session (optional).** Nothing in this plugin runs on its own when a session opens.
-    Offer the nearest thing: a marked block in the user's personal instructions file for Claude (the one in
-    `~/.claude` that Claude reads in every session) that asks Claude to give the rundown
+    Offer the nearest thing: a marked block in the user's personal instructions file for Claude (the one Claude
+    reads in every session) that asks Claude to give the rundown
     before its first reply in the applications folder. Show the exact text first and write it only on a clear yes:
 
     ```

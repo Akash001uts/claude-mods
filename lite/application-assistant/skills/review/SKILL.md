@@ -5,7 +5,7 @@ description: Weekly review of the user's job applications from their application
 
 # Weekly review
 
-Read the tracker (from the profile, `~/.claude/application-assistant/profile.md`) and `reminders.json`. Run the inbox
+Read the tracker (from the profile, `~/application-assistant/profile.md`) and `reminders.json`. Run the inbox
 sweep first (load `application-assistant-lite:check` with the Skill tool, argument `inbox`) if the last one (`lastSweep` in `state.json`) is more than a day old.
 
 Report, briefly:

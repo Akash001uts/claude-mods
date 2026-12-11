@@ -6,7 +6,7 @@ argument-hint: "[roles | inbox]"
 
 # Scan and inbox sweep
 
-Read `~/.claude/application-assistant/profile.md` and `state.json` first. If they don't exist, stop and suggest `/apply setup`. With `roles` do only part 1, with `inbox`
+Read `~/application-assistant/profile.md` and `state.json` first. If they don't exist, stop and suggest `/apply setup`. With `roles` do only part 1, with `inbox`
 only part 2.
 
 ## 1. New roles

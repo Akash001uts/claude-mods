@@ -21,8 +21,8 @@ fill in at setup, and it lives on your machine.
 Install it from the plugin directory. Install this or the code version (`application-assistant`), not both: they have the same commands and do the same job, so
 having both just doubles everything up.
 
-If you already used the code version, your profile, reminders and digests in `~/.claude/application-assistant/` keep
-working as they are. Run `/apply setup` once so it saves your folder, scan time and review day in its own file.
+If you already used the code version, run `/apply setup` once: it offers to copy your profile, reminders and digests
+across from the code version's data folder.
 
 ## How to use it
 
@@ -84,11 +84,11 @@ below).
 
 - **Files it reads and writes**, all through Claude's normal Read, Write and Edit tools (so you see the usual
   permission prompts):
-  - `~/.claude/application-assistant/profile.md`: your profile. Yours to read and edit.
-  - `~/.claude/application-assistant/state.json`: applications folder, scan time, weekly review day, and when the
+  - `~/application-assistant/profile.md`: your profile. Yours to read and edit.
+  - `~/application-assistant/state.json`: applications folder, scan time, weekly review day, and when the
     last scan, sweep, digest and review happened.
-  - `~/.claude/application-assistant/reminders.json`: due dates and follow-ups.
-  - `~/.claude/application-assistant/digests/`: daily digests and `seen.json`.
+  - `~/application-assistant/reminders.json`: due dates and follow-ups.
+  - `~/application-assistant/digests/`: daily digests and `seen.json`.
   - Your applications folder: the packs (`Applications/NN_Company_Role/` with resume copies, cover letters and
     `Application_Brief.md`) and your tracker, which is edited in place, never rebuilt.
   - Your resumes, read only. Base resumes are never edited.

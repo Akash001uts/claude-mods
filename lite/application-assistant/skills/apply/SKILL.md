@@ -8,7 +8,7 @@ argument-hint: "[check | <link> | ready <role> | fill <role> | review | setup | 
 
 The arguments are what the user typed after `/apply` (none means no arguments).
 
-Data lives in `~/.claude/application-assistant/`: `profile.md`, `state.json`, `reminders.json`, and `digests/`. Read them with your
+Data lives in `~/application-assistant/`: `profile.md`, `state.json`, `reminders.json`, and `digests/`. Read them with your
 normal tools. Never create or change them from this skill except where a step below says so.
 
 ## Route

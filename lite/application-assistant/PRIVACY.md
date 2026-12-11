@@ -19,9 +19,9 @@ normal tools.
 
 - In your applications folder, on your computer: the application packs (resume copies, cover letters,
   `Application_Brief.md`) and your tracker.
-- In `~/.claude/application-assistant/`: your profile (`profile.md`), its folder, scan times and review day (`state.json`),
+- In `~/application-assistant/`: your profile (`profile.md`), its folder, scan times and review day (`state.json`),
   your reminders (`reminders.json`), and the daily digests and the list of roles already seen (`digests/`).
-- In your personal instructions file for Claude (the one in `~/.claude` that Claude reads in every session), only if
+- In your personal instructions file for Claude (the one Claude reads in every session), only if
   you say yes at setup: a short marked block naming your applications folder, so Claude gives the rundown at the start
   of a session there.
 
@@ -41,7 +41,7 @@ normal tools.
 
 ## How long it's kept
 
-Until you delete it. Delete your applications folder and `~/.claude/application-assistant/`, delete the scheduled
+Until you delete it. Delete your applications folder and `~/application-assistant/`, delete the scheduled
 routine if you made one, and remove the `application-assistant` block from your personal instructions file for Claude
 if you added it (or ask Claude to).
 

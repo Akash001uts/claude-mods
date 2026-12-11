@@ -6,7 +6,7 @@ argument-hint: "<posting link>"
 
 # Check a role and build its pack
 
-Read `~/.claude/application-assistant/profile.md` first. If it
+Read `~/application-assistant/profile.md` first. If it
 doesn't exist, stop and suggest `/apply setup`.
 
 ## Rules that never bend
