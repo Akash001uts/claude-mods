@@ -101,4 +101,4 @@ up to date).
 
 Say what was set up in a few lines: the profile path, the tracker, whether the routine was created, and whether the
 session-start block was added. Then: `/apply` gives the rundown (scan status, new roles, what's due in the next
-week); `/apply <link>` checks a role and builds its pack; `/apply check` scans and sweeps the inbox.
+week); `/apply <posting>` checks a role and builds its pack; `/apply check` scans and sweeps the inbox.

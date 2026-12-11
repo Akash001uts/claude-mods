@@ -47,4 +47,4 @@ if you added it (or ask Claude to).
 
 ## Contact
 
-Open an issue on this plugin's GitHub repository (the one you installed it from).
+Open an issue in the repository this plugin comes from.

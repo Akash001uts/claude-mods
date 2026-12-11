@@ -32,7 +32,7 @@ Everything goes through `/apply`:
 |---|---|
 | `/apply` | The rundown: whether today's scan ran (or failed, and why), new roles in the last digest, OA, interview and closing dates and follow-ups due in the next week, and a weekly review reminder on your review day. If the scan was missed it runs it straight away. |
 | `/apply check` | Scan for roles and sweep your inbox for replies, update the tracker and reminders, show a table of what changed. `/apply check roles` or `/apply check inbox` does just one half. |
-| `/apply <link>` | Check one posting (still open on the employer's site, work rights, grad window, dates and hours, pay, duplicates, employer caps) and build its pack if it fits. |
+| `/apply <posting>` | Check one posting (still open on the employer's site, work rights, grad window, dates and hours, pay, duplicates, employer caps) and build its pack if it fits. |
 | `/apply ready <role>` | The 7-point pre-submit check. Tell it "I've submitted it" after and it saves the files and receipt and marks the tracker. |
 | `/apply fill <role>` | Fill the form in your Chrome (Claude in Chrome) and stop before submit. |
 | `/apply review` | Weekly review now. |
@@ -68,7 +68,7 @@ below).
 
 | Feature | Lite version |
 |---|---|
-| `/apply` command and its subcommands (`check`, `<link>`, `ready`, `fill`, `review`, `setup`, `help`) | Kept. `/apply` is now a skill that routes on what you type. Same subcommands and usage messages. |
+| `/apply` command and its subcommands (`check`, `<posting>`, `ready`, `fill`, `review`, `setup`, `help`) | Kept. `/apply` is now a skill that routes on what you type. Same subcommands and usage messages. |
 | The six skills (setup, check, role, ready, fill, review) | Kept, same steps. Only the parts that needed code were taken out. |
 | Rundown on `/apply` | Kept, and now it also lists every reminder due in the next week (what the band used to show) and says plainly whether today's scan ran, was missed, failed or isn't due yet. |
 | One-time setup offer at the start of your first session | Gone. Nothing code-free runs at session start. `/apply` tells you to run `/apply setup` if you're not set up, and asking "set up my job applications" works too. |

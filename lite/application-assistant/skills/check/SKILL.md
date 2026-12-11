@@ -49,6 +49,6 @@ their connectors, CSV as text.
 ## 4. Report
 
 A short table: new roles (company, role, closes, fit), status changes (company, role, old → new), and what's due this
-week. Then one line: `/apply <link>` to check a role and build its pack. For a follow-up, offer to draft a short,
+week. Then one line: `/apply <posting>` to check a role and build its pack. For a follow-up, offer to draft a short,
 polite email to the recruiter or HR for the user to copy and send (in their voice with the voice-profile mod if it's
 installed). Never send it.
