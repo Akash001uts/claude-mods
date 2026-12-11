@@ -16,7 +16,7 @@ only part 2.
    If it's there, take its roles. If not, run the scan here:
 2. **Scan.** For each target company, its own job board (Greenhouse, Lever, Ashby, Workday, or its careers site's
    public API). Then the country job sites with open APIs for the places in the profile, and a web search for the role
-   types. A site that blocks scripts can be read through Claude in Chrome, only if the user asks.
+   types. If a site can't be read this way, skip it and name it in the digest.
 3. **Dedupe** against the tracker by the posting's link (including links inside hyperlinked cells) and by company plus
    role, and against `digests/seen.json`. A role only shows up once.
 4. **Quick filter** against the profile: role type, location, dates. Drop clear mismatches; keep anything unclear for
