@@ -6,7 +6,7 @@ description: Weekly review of the user's job applications from their application
 # Weekly review
 
 Read the tracker (from the profile, `~/.claude/application-assistant/profile.md`) and `reminders.json`. Run the inbox
-sweep first (load `application-assistant-lite:check` with the Skill tool, argument `inbox`) if the last one (`lastSweep` in `config.json`) is more than a day old.
+sweep first (load `application-assistant-lite:check` with the Skill tool, argument `inbox`) if the last one (`lastSweep` in `state.json`) is more than a day old.
 
 Report, briefly:
 
@@ -17,4 +17,4 @@ Report, briefly:
   user to copy and send. Never send it.
 - **Drop or park:** roles past closing, Open - apply rows that went stale, employers at their cap.
 
-Set `lastReview` in `config.json` to today's date.
+Set `lastReview` in `state.json` to today's date.

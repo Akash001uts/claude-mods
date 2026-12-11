@@ -6,8 +6,7 @@ argument-hint: "[roles | inbox]"
 
 # Scan and inbox sweep
 
-Read `~/.claude/application-assistant/profile.md` and `config.json` first (`CLAUDE_CONFIG_DIR` instead of
-`~/.claude` if set). If they don't exist, stop and suggest `/apply setup`. With `roles` do only part 1, with `inbox`
+Read `~/.claude/application-assistant/profile.md` and `state.json` first. If they don't exist, stop and suggest `/apply setup`. With `roles` do only part 1, with `inbox`
 only part 2.
 
 ## 1. New roles
@@ -23,13 +22,13 @@ only part 2.
    a `role` check.
 5. **Write the digest** to `digests/YYYY-MM-DD.md`, oldest-opened roles first, with company, role, location, link,
    closing date and one line on fit. Add each link to `seen.json`.
-6. **Record the scan** in `config.json`: `lastScan` (ISO time), `lastScanOk` (true, or false with `lastScanError`
+6. **Record the scan** in `state.json`: `lastScan` (ISO time), `lastScanOk` (true, or false with `lastScanError`
    saying what failed), `lastDigest` (the date) and `newRoles` (the count). Never hide a failed scan: say it.
 
 ## 2. Inbox sweep
 
 1. Search the connected inbox (Gmail and/or Outlook, as the profile says) since the last sweep (`lastSweep` in
-   `config.json`, else 14 days) for application mail: senders from applicant systems (Workday, Greenhouse, Lever,
+   `state.json`, else 14 days) for application mail: senders from applicant systems (Workday, Greenhouse, Lever,
    Ashby, SmartRecruiters, iCIMS, Oracle, HackerRank, CodeSignal, HireVue and similar) and phrases like "thank you for
    applying", "unfortunately", "assessment", "interview", "next steps", "offer".
 2. Match each thread to a tracker row (company and role). For each: receipt → Applied (with the date); assessment →
@@ -39,7 +38,7 @@ only part 2.
    "YYYY-MM-DD", "kind": "oa", "role": "NN_Company_Role"}`). For a row Applied 14 or more days ago with no response,
    add a `followup` reminder once, and mark No response if it has been more than 6 weeks. Mark reminders that are
    past or answered `"done": true`. Write valid JSON.
-4. Set `lastSweep` in `config.json`.
+4. Set `lastSweep` in `state.json`.
 
 ## 3. The tracker
 

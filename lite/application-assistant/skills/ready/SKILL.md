@@ -7,7 +7,7 @@ argument-hint: "<role folder or company>"
 # Pre-submit check
 
 Find the pack (`Applications/NN_Company_Role/` in the applications folder from
-`~/.claude/application-assistant/config.json`) and read its `Application_Brief.md` and files, and the profile.
+`~/.claude/application-assistant/state.json`) and read its `Application_Brief.md` and files, and the profile.
 
 ## The seven checks
 

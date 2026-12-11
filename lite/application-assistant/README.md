@@ -18,15 +18,11 @@ fill in at setup, and it lives on your machine.
 
 ## Install
 
-```
-/plugin install application-assistant-lite --marketplace Akash001uts/claude-mods
-```
-
-Install this or the code version (`application-assistant`), not both: they have the same commands and do the same job, so
+Install it from the plugin directory. Install this or the code version (`application-assistant`), not both: they have the same commands and do the same job, so
 having both just doubles everything up.
 
-If you already used the code version, your profile, `config.json`, `reminders.json` and digests in
-`~/.claude/application-assistant/` keep working as they are. Nothing needs migrating.
+If you already used the code version, your profile, reminders and digests in `~/.claude/application-assistant/` keep
+working as they are. Run `/apply setup` once so it saves your folder, scan time and review day in its own file.
 
 ## How to use it
 
@@ -64,8 +60,8 @@ country, graduation and term dates, where you'd work in priority order, role typ
 experience already fits" track), target companies and a skip list, a never-claim list suggested from your resumes,
 your applications folder, your tracker (Excel, Google Sheets, Notion or CSV; an existing one is used as it is), your
 inbox (Gmail, Outlook or both), a daily scan time and a weekly review day. It can also create the daily scheduled
-cloud routine (through `/schedule`) that scans and emails you a digest, and it offers to add a small marked block to
-your `~/.claude/CLAUDE.md` so you get the rundown at the start of a session in your applications folder (more on that
+cloud routine that scans and emails you a digest, and it offers to add a small marked block to your personal
+instructions file for Claude so you get the rundown at the start of a session in your applications folder (more on that
 below).
 
 ## What's different from the code version
@@ -73,35 +69,34 @@ below).
 | Feature | Lite version |
 |---|---|
 | `/apply` command and its subcommands (`check`, `<link>`, `ready`, `fill`, `review`, `setup`, `help`) | Kept. `/apply` is now a skill that routes on what you type. Same subcommands and usage messages. |
-| The six skills (setup, check, role, ready, fill, review) | Kept, same steps. Only references to the hooks were taken out. |
+| The six skills (setup, check, role, ready, fill, review) | Kept, same steps. Only the parts that needed code were taken out. |
 | Rundown on `/apply` | Kept, and now it also lists every reminder due in the next week (what the band used to show) and says plainly whether today's scan ran, was missed, failed or isn't due yet. |
 | One-time setup offer at the start of your first session | Gone. Nothing code-free runs at session start. `/apply` tells you to run `/apply setup` if you're not set up, and asking "set up my job applications" works too. |
-| Rundown at session start in the applications folder | Changed. Setup offers an optional marked block in `~/.claude/CLAUDE.md` asking Claude to give the rundown before its first reply in that folder. So it shows after your first message, not the moment the session opens. Without the block, run `/apply`. |
+| Rundown at session start in the applications folder | Changed. Setup offers an optional marked block in your personal instructions file for Claude, asking Claude to give the rundown before its first reply in that folder. So it shows after your first message, not the moment the session opens. Without the block, run `/apply`. |
 | Catch-up scan if the scheduled routine didn't run | Changed. The rundown spots a missed scan and runs `/apply check` right then. It happens when you run `/apply` (or on your first message, with the block), not by itself. |
 | Reminders band above the prompt | Gone, because a plugin without code can't draw anything. The same reminders (OA, interview, closing dates, follow-ups, soonest first, overdue ones included) are in the `/apply` rundown, all of them instead of the top 3. |
 | Weekly review nudge on your review day | Changed. It's a line in the rundown on that day, not a message at session start. |
-| Daily scheduled cloud routine | Kept. Setup still creates it with `/schedule` if you say yes. |
+| Daily scheduled cloud routine | Kept. Setup still creates it if you say yes. |
 | Follow-up email drafts after 14 days | Kept, offered in the rundown, the check and the review. Never sent. |
 | "Already offered setup" flag in plugin storage | Gone, nothing to remember. |
-| Hooks | None. A prompt hook can't run at session start or add context to a prompt, so none of them earned their place. |
 
 ## What it runs and stores
 
 - **Files it reads and writes**, all through Claude's normal Read, Write and Edit tools (so you see the usual
   permission prompts):
   - `~/.claude/application-assistant/profile.md`: your profile. Yours to read and edit.
-  - `~/.claude/application-assistant/config.json`: applications folder, scan time, weekly review day, and when the
+  - `~/.claude/application-assistant/state.json`: applications folder, scan time, weekly review day, and when the
     last scan, sweep, digest and review happened.
   - `~/.claude/application-assistant/reminders.json`: due dates and follow-ups.
   - `~/.claude/application-assistant/digests/`: daily digests and `seen.json`.
-  - (`$CLAUDE_CONFIG_DIR` instead of `~/.claude` if you set it.)
   - Your applications folder: the packs (`Applications/NN_Company_Role/` with resume copies, cover letters and
     `Application_Brief.md`) and your tracker, which is edited in place, never rebuilt.
   - Your resumes, read only. Base resumes are never edited.
-  - `~/.claude/CLAUDE.md`, only if you say yes to the session-start block at setup. It shows you the exact text, backs
+  - Your personal instructions file for Claude, only if you say yes to the session-start block at setup. It shows you
+    the exact text, backs
     the file up first, and only touches the lines between `<!-- application-assistant:start -->` and
     `<!-- application-assistant:end -->`. Ask it to remove the block and it deletes just those lines.
-- **What it runs.** A shell command to get the real date and time for the rundown. Excel trackers go through the
+- **What it runs.** It checks the real date and time on your computer for the rundown. Excel trackers go through the
   xlsx skill, Google Sheets and Notion through their connectors.
 - **What leaves the machine:**
   - Postings, resume text and anything else Claude reads go to Anthropic through Claude Code, like any other file.
@@ -113,7 +108,7 @@ below).
   - Your inbox is only read through your own Gmail or Outlook connector, and only for application emails and the
     digest.
   - `/apply fill` types your details into the employer's form in your own Chrome. It asks before entering personal
-    details, never types passwords or ID numbers, and never submits. Nothing reaches an employer until you submit.
+    details, never enters ID numbers, and never submits. Nothing reaches an employer until you submit.
 - **What it creates.** One scheduled cloud routine, at setup, only if you say yes.
 
 [Privacy](PRIVACY.md): what it reads and stores, where, who it's shared with and how to delete it.

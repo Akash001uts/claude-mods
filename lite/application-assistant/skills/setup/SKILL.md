@@ -10,10 +10,11 @@ Build (or edit) the profile every other application-assistant skill works from, 
 at a time with the AskUserQuestion tool where there are clear options and in plain chat where answers are free text.
 Nothing personal is assumed: every field comes from the user's own answers or their own resumes.
 
-Files, all in `~/.claude/application-assistant/` (use `CLAUDE_CONFIG_DIR` instead of `~/.claude` if it's set):
+Files, all in `~/.claude/application-assistant/`:
 
 - `profile.md`: the profile, in the sections below. The user's to read and edit.
-- `config.json`: what `/apply` reads for the rundown (shape below). Write valid JSON only.
+- `state.json`: what `/apply` reads for the rundown (shape below). Write valid JSON only. If an older
+  file from the code version holds the same fields, copy them across.
 - `reminders.json`: `[]` to start; other skills add to it.
 - `digests/`: the scan's daily digests and `seen.json`.
 
@@ -46,9 +47,9 @@ Ask in this order. Say why each one matters in a few words, and that they can sk
    Statuses: Open - apply, Applied, In progress, Rejected, Ineligible, No response, Offer, Check, Opens later. For
    Excel, use the xlsx skill if available; never rebuild an existing tracker.
 10. **Inboxes.** Gmail, Outlook (Microsoft 365 connector) or both. Check the chosen connector is connected; if not,
-    say how to connect it (claude.ai > Settings > Connectors).
+    say how to connect it (Claude's Connectors page).
 11. **Daily scan time** (e.g. 08:00). Then ask: "Create a scheduled cloud routine that scans for roles every day at
-    that time?" With a yes, use the `schedule` skill to create one. Its prompt: scan the target companies' job boards
+    that time?" With a yes, create it with the `schedule` skill. Its prompt: scan the target companies' job boards
     (Greenhouse, Lever, Ashby, Workday and public career APIs), the country job sites with open APIs and a web search
     for the role types and places in the profile (paste the relevant profile sections into the routine prompt, since
     the routine can't read local files), and email the user a digest with the subject
@@ -57,7 +58,8 @@ Ask in this order. Say why each one matters in a few words, and that they can sk
     it then, or they can run `/apply check` any time.
 12. **Weekly review**: on or off, and which day.
 13. **Rundown at the start of a session (optional).** Nothing in this plugin runs on its own when a session opens.
-    Offer the nearest thing: a marked block in the user's `~/.claude/CLAUDE.md` that asks Claude to give the rundown
+    Offer the nearest thing: a marked block in the user's personal instructions file for Claude (the one in
+    `~/.claude` that Claude reads in every session) that asks Claude to give the rundown
     before its first reply in the applications folder. Show the exact text first and write it only on a clear yes:
 
     ```
@@ -68,7 +70,7 @@ Ask in this order. Say why each one matters in a few words, and that they can sk
     <!-- application-assistant:end -->
     ```
 
-    Back up `~/.claude/CLAUDE.md` first (copy it to `CLAUDE.md.bak-application-assistant`), then add the block at the
+    Back up that file first (a copy next to it, with `.bak-application-assistant` added to its name), then add the block at the
     end, or replace an existing block between the same markers. Change nothing else in the file. If the user later
     asks to remove it, delete only the lines from the start marker to the end marker. If the applications folder
     changes, update the path inside the block (with the user's okay).
@@ -79,7 +81,7 @@ Ask in this order. Say why each one matters in a few words, and that they can sk
 `Resumes` (path, format, role type each), `Work rights`, `Dates`, `Where`, `What` (and the second track), `Target
 companies`, `Skip list`, `Never claim`, `Applications folder`, `Tracker`, `Inboxes`, `Scan`, `Weekly review`.
 
-`config.json`:
+`state.json`:
 
 ```json
 {

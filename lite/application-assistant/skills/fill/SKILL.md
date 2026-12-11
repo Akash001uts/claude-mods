@@ -11,8 +11,8 @@ Claude in Chrome tools and open the posting's application form in a new tab.
 
 - Fill fields from the brief's form answers and the profile, so availability, work rights and grad date read the
   same across every firm. Upload the pack's resume (and cover letter where there's a field for one).
-- Claude's own safety rules apply and this skill doesn't change them: ask before entering personal details, never type
-  passwords or ID numbers, and **never submit**. Logins and CAPTCHAs are the user's to do.
+- Claude's own safety rules apply and this skill doesn't change them: ask before entering personal details, never enter
+  ID numbers, and **never submit**. Account pages and CAPTCHAs are the user's to do.
 - A question the brief doesn't answer: stop and ask the user, then add the answer to the brief's form answers for
   next time.
 - Stop on the last page before submit. List what was filled, anything left blank and why, then tell the user to
