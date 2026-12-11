@@ -1,7 +1,7 @@
 ---
 name: role
-description: Check one job or internship posting against the user's application-assistant profile (still open, eligibility, grad window, dates, pay, duplicates, employer caps) and, if it fits, build its application pack - a resume picked or tailored for the role, a cover letter where the form wants one, and an Application_Brief.md with the form answers. Use when the user runs /apply <posting>, pastes a posting and asks "should I apply", "check this role", "build the pack for this".
-argument-hint: "<posting>"
+description: Check one job or internship posting against the user's application-assistant profile (still open, eligibility, grad window, dates, pay, duplicates, employer caps) and, if it fits, build its application pack - a resume picked or tailored for the role, a cover letter where the form wants one, and an Application_Brief.md with the form answers. Use when the user runs /apply with a posting, pastes a posting and asks "should I apply", "check this role", "build the pack for this".
+argument-hint: "[posting]"
 ---
 
 # Check a role and build its pack

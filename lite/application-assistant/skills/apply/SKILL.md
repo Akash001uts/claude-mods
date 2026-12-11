@@ -1,7 +1,7 @@
 ---
 name: apply
-description: The /apply command for the user's job and internship applications (application-assistant). With no arguments it gives the rundown - whether today's role scan ran, new roles in the last digest, OA, interview and closing dates and follow-ups due in the next week, and the weekly review if it's that day. With arguments it routes - /apply check, /apply <posting>, /apply ready <role>, /apply fill <role>, /apply review, /apply setup, /apply help. Use when the user runs /apply, or asks "what's due on my applications", "any application reminders", "application rundown", "what's on for my applications this week", "anything due for my internships".
-argument-hint: "[check | <posting> | ready <role> | fill <role> | review | setup | help]"
+description: The /apply command for the user's job and internship applications (application-assistant). With no arguments it gives the rundown - whether today's role scan ran, new roles in the last digest, OA, interview and closing dates and follow-ups due in the next week, and the weekly review if it's that day. With arguments it routes - /apply check, /apply with a pasted posting, /apply ready or /apply fill with a role, /apply review, /apply setup, /apply help. Use when the user runs /apply, or asks "what's due on my applications", "any application reminders", "application rundown", "what's on for my applications this week", "anything due for my internships".
+argument-hint: "[check | posting | ready role | fill role | review | setup | help]"
 ---
 
 # /apply
@@ -19,7 +19,7 @@ Take the first word of the arguments (case doesn't matter) and the rest:
 |---|---|
 | (nothing) | The **rundown** below. |
 | `help` | Show the help block below, nothing else. |
-| a job posting (pasted from the browser) | Load `application-assistant-lite:role` with the Skill tool, passing it. |
+| a pasted job posting | Load `application-assistant-lite:role` with the Skill tool, passing it. |
 | `check` | Load `application-assistant-lite:check`, passing the rest (`roles` or `inbox`, or nothing). |
 | `ready` | Load `application-assistant-lite:ready`, passing the rest as the role. |
 | `fill` | Load `application-assistant-lite:fill`, passing the rest as the role. |
