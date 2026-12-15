@@ -1,9 +1,5 @@
 # application-assistant (lite)
 
-This is the code-free version of my application-assistant mod. The plugin directory now only takes plugins made of
-Markdown, JSON and images unless you're a Verified organisation, so I rebuilt it with just skills. It's here so I can
-use it for a while and see if it's good enough without the code.
-
 ## What it does
 
 Applying for internships by hand is the same loop every day: find new roles, check whether I'm even eligible (work
@@ -65,6 +61,9 @@ instructions file for Claude so you get the rundown at the start of a session in
 below).
 
 ## What's different from the code version
+
+This is the code-free version of my application-assistant mod. The plugin directory now only takes plugins made of
+Markdown, JSON and images unless you're a Verified organisation, so I rebuilt it with just skills.
 
 | Feature | Lite version |
 |---|---|
