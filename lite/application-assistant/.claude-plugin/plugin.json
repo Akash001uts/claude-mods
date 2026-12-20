@@ -1,7 +1,6 @@
 {
   "name": "application-assistant-lite",
-  "displayName": "Application Assistant",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "Job and internship applications: /apply rundown with what's due, role scans, eligibility checks against your own profile, application packs with a resume picked or tailored for the role and a cover letter where the form wants one, form filling in Chrome for you to submit, and a tracker kept up to date from your inbox",
   "author": {
     "name": "Akash Bhatnagar"
