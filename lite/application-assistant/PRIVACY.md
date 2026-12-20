@@ -1,9 +1,9 @@
-# Privacy: application-assistant (lite)
+# Privacy: Application Assistant
 
 Last updated 11 December 2026.
 
 application-assistant runs on your own computer inside Claude Code. Nothing of mine runs for it anywhere else, and it doesn't
-collect anything or send anything to me. This lite version has no code: it's instructions Claude follows with its
+collect anything or send anything to me. This version has no code: it's instructions Claude follows with its
 normal tools.
 
 ## What it reads

@@ -1,4 +1,4 @@
-# application-assistant (lite)
+# Application Assistant
 
 ## What it does
 
@@ -65,7 +65,7 @@ below).
 This is the code-free version of my application-assistant mod. The plugin directory now only takes plugins made of
 Markdown, JSON and images unless you're a Verified organisation, so I rebuilt it with just skills.
 
-| Feature | Lite version |
+| Feature | This version |
 |---|---|
 | `/apply` command and its subcommands (`check`, `<posting>`, `ready`, `fill`, `review`, `setup`, `help`) | Kept. `/apply` is now a skill that routes on what you type. Same subcommands and usage messages. |
 | The six skills (setup, check, role, ready, fill, review) | Kept, same steps. Only the parts that needed code were taken out. |
