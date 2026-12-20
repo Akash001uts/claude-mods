@@ -1,18 +1,9 @@
 {
   "name": "context-bar",
-  "version": "0.4.3",
-  "description": "Stacked bar of the context window above or below the prompt, coloured by /context category, with rate limits, room before compaction and session length; /context-bar details for a full token breakdown",
+  "version": "1.0.0",
+  "description": "Run /context-bar once to turn it on. For Claude Code in the terminal: a bar showing how full your context window is, with your 5-hour and 7-day limits, when they reset, whether you'll run out early at this pace, and session length",
   "author": {
     "name": "Akash Bhatnagar"
   },
-  "license": "MIT",
-  "types": "./types/index.d.ts",
-  "userConfig": {
-    "position": {
-      "type": "string",
-      "title": "Bar position",
-      "description": "above draws the bar above the prompt, below draws it under the prompt; /context-bar above or /context-bar below sets it too",
-      "default": "above"
-    }
-  }
+  "license": "MIT"
 }
