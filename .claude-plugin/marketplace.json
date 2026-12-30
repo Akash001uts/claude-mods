@@ -77,7 +77,7 @@
       "name": "pinned-notes-lite",
       "source": "./lite/pinned-notes",
       "description": "Pin notes, files and rules with /pin: they go in a marked block in the project's CLAUDE.local.md (or ~/.claude/CLAUDE.md with --global), so Claude loads them every session and after compaction until you /unpin them (Code-free version of pinned-notes: install one or the other, not both.)",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "voice-profile-lite",
