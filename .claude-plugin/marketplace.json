@@ -89,7 +89,7 @@
       "name": "assessment-marker-lite",
       "source": "./lite/assessment-marker",
       "description": "Marks your uni assessments against the real rubric with High Distinction as the bar: a strict nine-section review, re-marks that catch regressions, a check before you submit, and it learns what each subject's marker cares about. Code-free version: skills only (Code-free version of assessment-marker: install one or the other, not both.)",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "session-archive-lite",

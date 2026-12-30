@@ -1,7 +1,17 @@
 {
   "name": "assessment-marker-lite",
-  "version": "1.0.0",
-  "description": "Marks your uni assessments against the real rubric with High Distinction as the bar: a strict nine-section review, re-marks that catch regressions, a check before you submit, and it learns what each subject's marker cares about. Code-free version: skills only",
+  "displayName": "Assessment Marker: Assignment Grading and Feedback",
+  "version": "1.0.1",
+  "description": "Assignment grading and feedback for university students: marks your work against the real rubric with High Distinction as the bar, with a strict nine-section review, re-marks that catch regressions, a check before you submit, and it learns what each subject's marker cares about. Code-free version.",
+  "keywords": [
+    "education",
+    "students",
+    "university",
+    "grading",
+    "rubric",
+    "feedback",
+    "study"
+  ],
   "author": {
     "name": "Akash Bhatnagar"
   },
