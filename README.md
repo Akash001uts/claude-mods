@@ -11,6 +11,25 @@ Install Context Bar in Claude Code:
 /plugin install context-bar@akash-mods
 ```
 
+## Official links on the Anthropic marketplace
+
+context-bar and all nine lite versions are live in Anthropic's plugin directory. Open a link to see the official listing and add it from Claude.
+
+| Mod | Official listing |
+| --- | --- |
+| [context-bar](plugins/context-bar) | [Open in Anthropic's plugin directory](https://claude.ai/plugins/id/c12c552c-872f-444e-bf53-779975265e18%40anthropic-plugin-directory) |
+| [auto-handoff-lite](lite/auto-handoff) | [Open in Anthropic's plugin directory](https://claude.ai/plugins/id/6eb774db-fb68-4044-9612-6192ab407f90%40anthropic-plugin-directory) |
+| [pinned-notes-lite](lite/pinned-notes) | [Open in Anthropic's plugin directory](https://claude.ai/plugins/id/ecfce709-a5f8-4958-bd07-d157627ef08d%40anthropic-plugin-directory) |
+| [voice-profile-lite](lite/voice-profile) | [Open in Anthropic's plugin directory](https://claude.ai/plugins/id/efd7c85a-447b-4ea5-ad31-0b8ecd28f71b%40anthropic-plugin-directory) |
+| [assessment-marker-lite](lite/assessment-marker) | [Open in Anthropic's plugin directory](https://claude.ai/plugins/id/1e18b83a-969c-4055-858c-bce58c9d7d9d%40anthropic-plugin-directory) |
+| [session-archive-lite](lite/session-archive) | [Open in Anthropic's plugin directory](https://claude.ai/plugins/id/f0a7ef85-7ce6-459c-82b5-27a96c6cd6ca%40anthropic-plugin-directory) |
+| [course-correct-lite](lite/course-correct) | [Open in Anthropic's plugin directory](https://claude.ai/plugins/id/21c7c3e7-23c1-4940-ad00-65c1edee1652%40anthropic-plugin-directory) |
+| [tool-guards-lite](lite/tool-guards) | [Open in Anthropic's plugin directory](https://claude.ai/plugins/id/d241b22e-ae63-491d-8ac6-9bbbc65bc541%40anthropic-plugin-directory) |
+| [needs-you-lite](lite/needs-you) | [Open in Anthropic's plugin directory](https://claude.ai/plugins/id/24fafd4e-d339-466a-abc5-46ea03a7e422%40anthropic-plugin-directory) |
+| [application-assistant-lite](lite/application-assistant) | [Open in Anthropic's plugin directory](https://claude.ai/plugins/id/59d48e8e-fe87-4a9a-9af1-ae0cbc280bb8%40anthropic-plugin-directory) |
+
+You can also install any mod straight from this repo with the commands below.
+
 | Mod | What it does | Lite version (start here) | Full version (with code) |
 | --- | --- | --- | --- |
 | context-bar | Always-on bar showing how full the context window is, plus your rate limits | Full version only | [context-bar](plugins/context-bar): published in Claude's plugin directory |
