@@ -1,7 +1,16 @@
 {
   "name": "voice-profile-lite",
-  "version": "1.0.0",
-  "description": "Drafts and edits messages in your own voice. /write setup learns how you write from the sources you tick (Gmail, Slack, LinkedIn posts, assignments), then plain requests like \"reply to this recruiter\" come out sounding like you. Code-free version.",
+  "displayName": "Voice Profile: Writing Assistant in Your Own Voice",
+  "version": "1.0.1",
+  "description": "Writing assistant for emails, messages and posts in your own voice and tone: /write setup learns how you write from the sources you tick (Gmail, Slack, LinkedIn posts, assignments), then plain requests like \"reply to this recruiter\" come out sounding like you. Code-free version.",
+  "keywords": [
+    "writing",
+    "email",
+    "tone",
+    "style",
+    "copywriting",
+    "LinkedIn"
+  ],
   "author": {
     "name": "Akash Bhatnagar"
   },

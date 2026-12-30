@@ -83,7 +83,7 @@
       "name": "voice-profile-lite",
       "source": "./lite/voice-profile",
       "description": "Drafts and edits messages in your own voice. /write setup learns how you write from the sources you tick (Gmail, Slack, LinkedIn posts, assignments), then plain requests like \"reply to this recruiter\" come out sounding like you. Code-free version. (Code-free version of voice-profile: install one or the other, not both.)",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "assessment-marker-lite",
