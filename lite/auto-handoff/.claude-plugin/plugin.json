@@ -1,8 +1,16 @@
 {
   "name": "auto-handoff-lite",
-  "displayName": "Auto Handoff (lite)",
-  "version": "1.0.0",
-  "description": "Hands a long session off cleanly: /wrap-up updates the project's docs, writes a handoff file with a kickoff prompt, and gives you the exact /compact line to paste. /handoff resume picks the work back up in a fresh session",
+  "displayName": "Auto Handoff: Context Window and Compaction Helper",
+  "version": "1.0.1",
+  "description": "Context window manager for long Claude Code sessions: before compaction, /wrap-up updates your project docs, writes a handoff file with a kickoff prompt and gives you the exact /compact line to paste. /handoff resume picks the work back up in a fresh session. Code-free version.",
+  "keywords": [
+    "context window",
+    "compaction",
+    "handoff",
+    "long sessions",
+    "memory",
+    "productivity"
+  ],
   "author": {
     "name": "Akash Bhatnagar"
   },

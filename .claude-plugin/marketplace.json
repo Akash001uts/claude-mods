@@ -71,7 +71,7 @@
       "name": "auto-handoff-lite",
       "source": "./lite/auto-handoff",
       "description": "Hands a long session off cleanly: /wrap-up updates the project's docs, writes a handoff file with a kickoff prompt, and gives you the exact /compact line to paste. /handoff resume picks the work back up in a fresh session (Code-free version of auto-handoff: install one or the other, not both.)",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "pinned-notes-lite",
