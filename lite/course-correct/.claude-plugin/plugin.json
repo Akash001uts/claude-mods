@@ -1,7 +1,15 @@
 {
   "name": "course-correct-lite",
-  "version": "1.1.0",
-  "description": "Code-free version. /coach writes rules into your CLAUDE.md so Claude runs code before saying it works, stops after the same error twice, and drops stock phrases like \"You're absolutely right\", plus your own bans, comment limit and reply language",
+  "displayName": "Course Correct: Code Quality and Testing Guardrails",
+  "version": "1.1.1",
+  "description": "Code quality and testing guardrails: /coach writes rules into your CLAUDE.md so Claude runs tests or the code before saying it works, stops after the same error twice, and drops stock phrases like \"You're absolutely right\", plus your own bans, comment limit and reply language. Code-free version.",
+  "keywords": [
+    "code quality",
+    "testing",
+    "debugging",
+    "guardrails",
+    "CLAUDE.md"
+  ],
   "author": {
     "name": "Akash Bhatnagar"
   },

@@ -101,7 +101,7 @@
       "name": "course-correct-lite",
       "source": "./lite/course-correct",
       "description": "Code-free version. /coach writes rules into your CLAUDE.md so Claude runs code before saying it works, stops after the same error twice, and drops stock phrases like \"You're absolutely right\", plus your own bans, comment limit and reply language (Code-free version of course-correct: install one or the other, not both.)",
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "name": "tool-guards-lite",
