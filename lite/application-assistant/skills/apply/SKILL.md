@@ -1,15 +1,14 @@
 ---
 name: apply
-description: The /apply command for the user's job and internship applications (application-assistant). With no arguments it gives the rundown - whether today's role scan ran, new roles in the last digest, OA, interview and closing dates and follow-ups due in the next week, and the weekly review if it's that day. With arguments it routes - /apply check, /apply <link>, /apply ready <role>, /apply fill <role>, /apply review, /apply setup, /apply help. Use when the user runs /apply, or asks "what's due on my applications", "any application reminders", "application rundown", "what's on for my applications this week", "anything due for my internships".
-argument-hint: "[check | <link> | ready <role> | fill <role> | review | setup | help]"
+description: The /apply command for the user's job and internship applications (application-assistant). With no arguments it gives the rundown - whether today's role scan ran, new roles in the last digest, OA, interview and closing dates and follow-ups due in the next week, and the weekly review if it's that day. With arguments it routes - /apply check, /apply with a pasted posting, /apply ready or /apply fill with a role, /apply review, /apply setup, /apply help. Use when the user runs /apply, or asks "what's due on my applications", "any application reminders", "application rundown", "what's on for my applications this week", "anything due for my internships".
+argument-hint: "[check | posting | ready role | fill role | review | setup | help]"
 ---
 
 # /apply
 
-What the user typed after `/apply` (empty means no arguments): "$ARGUMENTS"
+The arguments are what the user typed after `/apply` (none means no arguments).
 
-Data lives in `~/.claude/application-assistant/` (use `$CLAUDE_CONFIG_DIR/application-assistant/` instead if that
-environment variable is set): `profile.md`, `config.json`, `reminders.json`, and `digests/`. Read them with your
+Data lives in `~/application-assistant/`: `profile.md`, `state.json`, `reminders.json`, and `digests/`. Read them with your
 normal tools. Never create or change them from this skill except where a step below says so.
 
 ## Route
@@ -20,7 +19,7 @@ Take the first word of the arguments (case doesn't matter) and the rest:
 |---|---|
 | (nothing) | The **rundown** below. |
 | `help` | Show the help block below, nothing else. |
-| starts with `http://` or `https://` | Load `application-assistant-lite:role` with the Skill tool, passing the link. |
+| a pasted job posting | Load `application-assistant-lite:role` with the Skill tool, passing it. |
 | `check` | Load `application-assistant-lite:check`, passing the rest (`roles` or `inbox`, or nothing). |
 | `ready` | Load `application-assistant-lite:ready`, passing the rest as the role. |
 | `fill` | Load `application-assistant-lite:fill`, passing the rest as the role. |
@@ -28,7 +27,7 @@ Take the first word of the arguments (case doesn't matter) and the rest:
 | `setup` | Load `application-assistant-lite:setup`, passing the rest (what to change, if anything). |
 | anything else | Say `Unknown: /apply <word>` and show the help block. |
 
-Before routing anything except `setup` and `help`: if `config.json` doesn't exist, say
+Before routing anything except `setup` and `help`: if `state.json` doesn't exist, say
 `application-assistant isn't set up yet: /apply setup.` (with the help block underneath when there were no arguments)
 and stop. If `ready` or `fill` has no role after it, say `Usage: /apply ready <role>` (or `fill`) and stop.
 
@@ -37,21 +36,18 @@ remaining words as its arguments, then follow what it says. Don't do the work fr
 
 Help block (show it exactly):
 
-```
-/apply                 rundown: scan status, new roles, what's due, follow-ups
-/apply check           scan for roles, sweep your inbox, update the tracker
-/apply <link>          check a role and build its application pack
-/apply ready <role>    the 7-point pre-submit check
-/apply fill <role>     fill the form in Chrome (you review and submit)
-/apply review          weekly review now
-/apply setup           set up or edit your profile
-```
+- `/apply` rundown: scan status, new roles, what's due, follow-ups
+- `/apply check` scan for roles, sweep your inbox, update the tracker
+- `/apply <posting>` check a role and build its application pack
+- `/apply ready <role>` the 7-point pre-submit check
+- `/apply fill <role>` fill the form in Chrome (you review and submit)
+- `/apply review` weekly review now
+- `/apply setup` set up or edit your profile
 
 ## The rundown
 
-1. Read `config.json` and `reminders.json` (a missing or broken `reminders.json` counts as no reminders).
-2. Get the real local date, time and weekday with a shell command (PowerShell: `Get-Date -Format "yyyy-MM-dd HH:mm dddd"`,
-   bash: `date "+%Y-%m-%d %H:%M %A"`). Don't guess them.
+1. Read `state.json` and `reminders.json` (a missing or broken `reminders.json` counts as no reminders).
+2. Get the real local date, time and weekday from the computer. Don't guess them.
 3. **Did today's scan run?** Work it out like this, with `scanTime` defaulting to `08:00`:
    - `lastScanOk` is `false`: **failed**. Say `The last scan failed: <lastScanError>.`
    - No `lastScan`: **missed** if the time now is past `scanTime`, otherwise **not due yet**.

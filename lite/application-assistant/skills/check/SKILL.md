@@ -6,8 +6,7 @@ argument-hint: "[roles | inbox]"
 
 # Scan and inbox sweep
 
-Read `~/.claude/application-assistant/profile.md` and `config.json` first (`CLAUDE_CONFIG_DIR` instead of
-`~/.claude` if set). If they don't exist, stop and suggest `/apply setup`. With `roles` do only part 1, with `inbox`
+Read `~/application-assistant/profile.md` and `state.json` first. If they don't exist, stop and suggest `/apply setup`. With `roles` do only part 1, with `inbox`
 only part 2.
 
 ## 1. New roles
@@ -16,20 +15,20 @@ only part 2.
    If it's there, take its roles. If not, run the scan here:
 2. **Scan.** For each target company, its own job board (Greenhouse, Lever, Ashby, Workday, or its careers site's
    public API). Then the country job sites with open APIs for the places in the profile, and a web search for the role
-   types. A site that blocks scripts can be read through Claude in Chrome, only if the user asks.
+   types. If a site can't be read this way, skip it and name it in the digest.
 3. **Dedupe** against the tracker by the posting's link (including links inside hyperlinked cells) and by company plus
    role, and against `digests/seen.json`. A role only shows up once.
 4. **Quick filter** against the profile: role type, location, dates. Drop clear mismatches; keep anything unclear for
    a `role` check.
 5. **Write the digest** to `digests/YYYY-MM-DD.md`, oldest-opened roles first, with company, role, location, link,
    closing date and one line on fit. Add each link to `seen.json`.
-6. **Record the scan** in `config.json`: `lastScan` (ISO time), `lastScanOk` (true, or false with `lastScanError`
+6. **Record the scan** in `state.json`: `lastScan` (ISO time), `lastScanOk` (true, or false with `lastScanError`
    saying what failed), `lastDigest` (the date) and `newRoles` (the count). Never hide a failed scan: say it.
 
 ## 2. Inbox sweep
 
 1. Search the connected inbox (Gmail and/or Outlook, as the profile says) since the last sweep (`lastSweep` in
-   `config.json`, else 14 days) for application mail: senders from applicant systems (Workday, Greenhouse, Lever,
+   `state.json`, else 14 days) for application mail: senders from applicant systems (Workday, Greenhouse, Lever,
    Ashby, SmartRecruiters, iCIMS, Oracle, HackerRank, CodeSignal, HireVue and similar) and phrases like "thank you for
    applying", "unfortunately", "assessment", "interview", "next steps", "offer".
 2. Match each thread to a tracker row (company and role). For each: receipt → Applied (with the date); assessment →
@@ -39,7 +38,7 @@ only part 2.
    "YYYY-MM-DD", "kind": "oa", "role": "NN_Company_Role"}`). For a row Applied 14 or more days ago with no response,
    add a `followup` reminder once, and mark No response if it has been more than 6 weeks. Mark reminders that are
    past or answered `"done": true`. Write valid JSON.
-4. Set `lastSweep` in `config.json`.
+4. Set `lastSweep` in `state.json`.
 
 ## 3. The tracker
 
@@ -50,6 +49,6 @@ their connectors, CSV as text.
 ## 4. Report
 
 A short table: new roles (company, role, closes, fit), status changes (company, role, old → new), and what's due this
-week. Then one line: `/apply <link>` to check a role and build its pack. For a follow-up, offer to draft a short,
+week. Then one line: `/apply <posting>` to check a role and build its pack. For a follow-up, offer to draft a short,
 polite email to the recruiter or HR for the user to copy and send (in their voice with the voice-profile mod if it's
 installed). Never send it.
