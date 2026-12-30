@@ -95,7 +95,7 @@
       "name": "session-archive-lite",
       "source": "./lite/session-archive",
       "description": "/sessions: copy your Claude Code sessions into an archive folder before the 30-day cleanup (when you ask), title and index them, search them by meaning or plain text, print usage stats, and raise cleanupPeriodDays with your OK (Code-free version of session-archive: install one or the other, not both.)",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "course-correct-lite",
