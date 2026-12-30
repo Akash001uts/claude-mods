@@ -1,7 +1,16 @@
 {
   "name": "application-assistant-lite",
-  "version": "1.0.0",
-  "description": "Job and internship applications, code-free: /apply rundown with what's due, role scans, eligibility checks against your own profile, application packs, form filling in Chrome for you to submit, and a tracker kept up to date from your inbox",
+  "displayName": "Application Assistant: Job Search and Internship Applications",
+  "version": "1.0.1",
+  "description": "Job search and application assistant for jobs and internships: /apply gives a rundown of what's due, plus role scans, eligibility checks against your own profile, application packs with a tailored resume and cover letter, form filling in Chrome for you to submit, and a tracker kept up to date from your inbox. Code-free version.",
+  "keywords": [
+    "job search",
+    "internships",
+    "resume",
+    "cover letter",
+    "career",
+    "applications"
+  ],
   "author": {
     "name": "Akash Bhatnagar"
   },

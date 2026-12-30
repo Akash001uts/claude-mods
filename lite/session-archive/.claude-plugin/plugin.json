@@ -1,7 +1,15 @@
 {
   "name": "session-archive-lite",
-  "version": "1.0.0",
-  "description": "/sessions: copy your Claude Code sessions into an archive folder before the 30-day cleanup (when you ask), title and index them, search them by meaning or plain text, print usage stats, and raise cleanupPeriodDays with your OK",
+  "displayName": "Session Archive: Session History Backup and Search",
+  "version": "1.0.1",
+  "description": "Session history backup and search for Claude Code: /sessions copies your sessions into an archive folder before the 30-day cleanup (when you ask), titles and indexes them, searches them by meaning or plain text, prints usage stats, and raises cleanupPeriodDays with your OK.",
+  "keywords": [
+    "session history",
+    "backup",
+    "search",
+    "transcripts",
+    "usage stats"
+  ],
   "author": {
     "name": "Akash Bhatnagar"
   },
