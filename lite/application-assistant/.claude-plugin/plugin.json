@@ -1,10 +1,19 @@
 {
   "name": "application-assistant-lite",
-  "version": "1.0.9",
-  "description": "Job and internship applications: /apply rundown with what's due, role scans, eligibility checks against your own profile, application packs with a resume picked or tailored for the role and a cover letter where the form wants one, form filling in Chrome for you to submit, and a tracker kept up to date from your inbox",
+  "displayName": "Application Assistant: Job Search and Internship Applications",
+  "version": "1.0.10",
+  "description": "Job search and application assistant for jobs and internships: /apply gives a rundown of what's due, plus role scans, eligibility checks against your own profile, application packs with a tailored resume and cover letter, form filling in Chrome for you to submit, and a tracker kept up to date from your inbox. Code-free version.",
   "author": {
     "name": "Akash Bhatnagar"
   },
   "license": "MIT",
-  "privacyPolicyUrl": "https://github.com/Akash001uts/claude-mods/blob/release-application-assistant-lite/lite/application-assistant/PRIVACY.md"
+  "privacyPolicyUrl": "https://github.com/Akash001uts/claude-mods/blob/release-application-assistant-lite/lite/application-assistant/PRIVACY.md",
+  "keywords": [
+    "job search",
+    "internships",
+    "resume",
+    "cover letter",
+    "career",
+    "applications"
+  ]
 }
