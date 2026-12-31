@@ -47,13 +47,13 @@
       "name": "tool-guards-lite",
       "source": "./lite/tool-guards",
       "description": "Stops Claude editing files through the shell (so /rewind works) and keeps its attribution out of your commits and PRs. Code-free version: /guards sets Claude Code's attribution setting, deny rules for shell edits, and rules in your CLAUDE.md (Code-free version of tool-guards: install one or the other, not both.)",
-      "version": "1.1.1"
+      "version": "1.1.2"
     },
     {
       "name": "needs-you-lite",
       "source": "./lite/needs-you",
       "description": "Get a Slack DM when Claude is stuck on a permission prompt or has finished and is waiting for you. Code-free version: /needs-you adds one Notification hook to your settings that calls your claude.ai Slack connector. Alerts only, no replies from Slack (Code-free version of needs-you: install one or the other, not both.)",
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "application-assistant-lite",
