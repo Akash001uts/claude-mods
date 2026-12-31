@@ -1,8 +1,8 @@
 {
   "name": "tool-guards-lite",
-  "displayName": "Tool Guards: Git Attribution and Safety Guardrails",
-  "version": "1.1.1",
-  "description": "Git and safety guardrails for Claude Code: keeps AI attribution out of your commits and pull requests, and stops file edits through the shell so /rewind works. /guards sets Claude Code's attribution setting, deny rules for shell edits, and rules in your CLAUDE.md. Code-free version.",
+  "displayName": "Tool Guards: Attribution and Safety Guardrails",
+  "version": "1.1.2",
+  "description": "Attribution and safety guardrails for Claude Code: keeps AI attribution out of your commits and pull requests, and stops file edits through the shell so /rewind works. /guards sets Claude Code's attribution setting, deny rules for shell edits, and rules in your CLAUDE.md. Code-free version.",
   "keywords": [
     "git",
     "commits",
