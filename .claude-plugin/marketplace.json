@@ -113,7 +113,7 @@
       "name": "needs-you-lite",
       "source": "./lite/needs-you",
       "description": "Get a Slack DM when Claude is stuck on a permission prompt or has finished and is waiting for you. Code-free version: /needs-you adds one Notification hook to your settings that calls your claude.ai Slack connector. Alerts only, no replies from Slack (Code-free version of needs-you: install one or the other, not both.)",
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "application-assistant-lite",

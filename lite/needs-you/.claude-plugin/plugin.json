@@ -1,8 +1,8 @@
 {
   "name": "needs-you-lite",
-  "displayName": "Needs You: Slack Notifications for Claude Code",
-  "version": "1.0.1",
-  "description": "Slack notifications for Claude Code: get a Slack DM when Claude is stuck on a permission prompt or has finished and is waiting for you. /needs-you sets up one Notification hook in your settings that calls your claude.ai Slack connector, and can test, turn off or remove it. Code-free version.",
+  "displayName": "Needs You: Notifications on the Move",
+  "version": "1.0.2",
+  "description": "Notifications on the move: get a Slack DM when Claude is stuck on a permission prompt or has finished and is waiting for you. /needs-you sets up one Notification hook in your settings that calls your claude.ai Slack connector, and can test, turn off or remove it. Code-free version.",
   "keywords": [
     "notifications",
     "Slack",
